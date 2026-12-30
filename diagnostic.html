@@ -182,7 +182,7 @@ function showResults(scroll){
   $('headline').textContent=`Your score: ${total} out of 100`;
   $('sum').textContent=`Your strongest area is ${areas[high].name.toLowerCase()}. The area holding you back most is ${A.name.toLowerCase()}, so start there.`;
   $('bars').innerHTML=order.map(k=>`<div class="bar${k===low?' low':''}"><div class="top"><span>${areas[k].name}</span><span>${s[k]}</span></div><div class="t"><i style="width:${Math.max(s[k],2)}%"></i></div></div>`).join('');
-  $('rec').innerHTML=`<span class="k">Your book to start with</span><h3>${A.book}</h3><p><b style="color:#fff">${A.sub}.</b> ${A.why}</p><p>It's part of The Human Operating System™ collection: all 9 books for $35, instead of $153 bought separately.</p><div class="acts"><a class="btn" href="${COLL}">Get the 9-book collection</a></div>`;
+  $('rec').innerHTML=`<span class="k">Your book to start with</span><h3>${A.book}</h3><p><b style="color:#fff">${A.sub}.</b> ${A.why}</p><p>It's part of The Human Operating System™ collection: all 9 books for $35, instead of $153 bought separately.</p><div class="acts"><a class="btn" href="${COLL}">Get the 9-book collection</a></div><p class="guar" style="font-size:13px;opacity:.8;margin-top:10px">30-day money-back guarantee. Not useful? Email derrick@tazzuba.com within 30 days for a full refund.</p>`;
   $('tips').innerHTML=A.tips.map(t=>`<li>${t}</li>`).join('');
   $('res').hidden=false;
   state.done=true;

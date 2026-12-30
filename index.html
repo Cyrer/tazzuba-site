@@ -72,12 +72,13 @@ nav ul a:hover{opacity:1;color:var(--or)}
 <section class="hero" id="top">
   <div class="w">
     <div>
-      <h1>Learn. Lead. <span>Grow.</span></h1>
-      <p>Practical books and how-to guides for leaders who carry the load. Stay calm under pressure, think clearly and build teams that thrive in the age of AI.</p>
+      <h1>Think clearly. Decide faster. <span>Stay calm.</span></h1>
+      <p>A practical operating system for leaders under constant pressure. Control your attention, make decisions you trust, and stay steady when AI and change speed everything up.</p><p class="k" style="color:#F26B21;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin:-14px 0 24px">Learn. Lead. Grow.</p>
       <div class="acts">
         <a class="btn" href="https://tazzuba.gumroad.com/l/yqkisn">Get the 9-book collection, $35</a>
         <a class="btn ghost" href="diagnostic.html">Take the free 3-minute check</a>
       </div>
+      <p class="guar" style="font-size:13px;opacity:.8;margin-top:10px">30-day money-back guarantee. Not useful? Email derrick@tazzuba.com within 30 days for a full refund.</p>
       <p class="tag">By Derrick Sekiziyivu, author of 39 books on Stoic leadership in the age of AI.</p>
     </div>
     <img src="hos-collection.jpg" alt="The nine covers of The Human Operating System collection" width="1000" height="1000">
@@ -134,7 +135,8 @@ nav ul a:hover{opacity:1;color:var(--or)}
     <div>
       <h2>9 books for the price of two</h2>
       <p>The Human Operating System™: the Master Volume, Algorithmic Stoicism, plus all 8 books of the Octology. Focus, decisions, emotional control, habits, bottlenecks, systems, teams and volatility.</p>
-      <p style="margin-top:24px"><a class="btn" style="background:#111;color:#fff" href="https://tazzuba.gumroad.com/l/yqkisn">Get the collection</a></p>
+      <p><b>Free bonus:</b> a 30-day implementation path that tells you what to read and do each day, with weekly review pages.</p>
+      <p style="margin-top:24px"><a class="btn" style="background:#111;color:#fff" href="https://tazzuba.gumroad.com/l/yqkisn">Get the collection</a></p><p class="guar" style="font-size:13px;opacity:.85;color:#111;margin-top:10px">30-day money-back guarantee. Not useful? Email derrick@tazzuba.com within 30 days for a full refund.</p>
     </div>
     <div class="bars" aria-label="Price comparison">
       <div class="bar">9 books bought one at a time: $153<i style="width:100%"></i></div>
@@ -157,7 +159,7 @@ a.g{text-decoration:none}a.g:hover{border-color:var(--or)}
 <section class="sec guides" id="products">
   <div class="w">
     <h2>Guides, toolkits and bundles</h2>
-    <p class="lead">Practical tools that turn the books into action. From a $19 starter guide to the complete library.</p>
+    <p class="lead">Practical tools that turn the books into action. From the $19 7-Day Reset to the complete library.</p>
     <div class="grid" id="guidelist"></div>
     <p class="soon">Launching January 2027. <a href="https://underload28.substack.com/subscribe" style="color:#fff">Join the free weekly Underload letter</a> to hear first.</p>
   </div>
@@ -218,7 +220,7 @@ const series=[
 ];
 document.getElementById('series').innerHTML=series.map(s=>`<div class="card${s.f?' feat':''}"><span class="n">${s.n}</span><h3>${s.t}</h3><p>${s.d}</p><a class="btn" href="${s.u}">${s.b}</a></div>`).join('');
 const guides=[
-  {t:"Algorithmic Stoicism Starter Guide",d:"Stay steady when everything around you moves. A 7-day starter plan.",p:"$19",u:"starter-guide.html"},
+  {t:"The 7-Day Algorithmic Stoicism Reset",d:"Seven days, ten minutes a day, to stay steady when everything around you moves.",p:"$19",u:"starter-guide.html"},
   {t:"Human Operating System Playbook",d:"Turn the 9 books into one weekly system you can run.",p:"$29",u:"hos-playbook.html"},
   {t:"Modern Leadership Toolkit",d:"Ready-to-use templates and scripts for leading a team.",p:"$39",u:"leadership-toolkit.html"},
   {t:"Everything Bundle",d:"All 33 books in 4 collections, plus every guide and toolkit.",p:"$79",u:"everything-bundle.html"}
